@@ -21,7 +21,7 @@ social: true # includes social icons at the bottom of the page
 
 Welcome to my personal webpage!
 
-I will join Stanford University as a [Postdoctoral Fellow](https://energypostdoc.stanford.edu/) in September, 2026. 
+I am a [Postdoctoral Fellow](https://energypostdoc.stanford.edu/) at Stanford University. 
 
 I received my Ph.D. from the Department of Economics at the [University of Wisconsin-Madison](https://econ.wisc.edu/). My research interests are in industrial organization, energy economics, applied econometrics, and machine learning. I have worked on applications in petroleum markets, electric vehicles, and electricity. I also enjoy adapting and developing ML/AI methods to estimate structural models.
 
