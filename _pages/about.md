@@ -19,12 +19,10 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Welcome to my personal webpage!
+Welcome to my personal webpage! 
 
-I am a [Postdoctoral Fellow](https://energypostdoc.stanford.edu/) at Stanford University. 
+I am a [Postdoctoral Fellow](https://energypostdoc.stanford.edu/) at Stanford University. My research interests are in industrial organization, energy economics, applied econometrics, and machine learning. I have worked on applications in petroleum markets, electric vehicles, and electricity. I also enjoy adapting and developing ML/AI methods to estimate structural models.
 
-I received my Ph.D. from the Department of Economics at the [University of Wisconsin-Madison](https://econ.wisc.edu/). My research interests are in industrial organization, energy economics, applied econometrics, and machine learning. I have worked on applications in petroleum markets, electric vehicles, and electricity. I also enjoy adapting and developing ML/AI methods to estimate structural models.
-
-I graduated with an M.S. in Statistics and a B.A. in Economics with [honors](https://economics.stanford.edu/impact-online-food-delivery-services-restaurant-sales) from [Stanford University](https://stanford.edu). I also received an M.S. in Economics from the [University of Wisconsin-Madison](https://econ.wisc.edu/).
+I received my Ph.D. and M.S. from the Department of Economics at the [University of Wisconsin-Madison](https://econ.wisc.edu/). I graduated with an M.S. in Statistics and a B.A. in Economics with Honors from [Stanford University](https://stanford.edu).
 
 If you have any questions or want to connect, feel free to [reach out](mailto:jackcollison@stanford.edu) to me.
